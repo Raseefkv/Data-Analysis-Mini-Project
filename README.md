@@ -37,6 +37,16 @@ The interactive dashboard includes:
 - **Shows by Year and Artist:** Highlights trends across years.
 - **Average Gross by Artist:** Compares average actual gross across artists.
 
-## Project Outcome
 
-This project demonstrates practical skills in data cleaning, data transformation, data analysis, and dashboard development using Excel and Power BI.
+## Key Insights
+
+- The dashboard covers **9 artists** and approximately **2,000 shows**.
+- The combined actual gross revenue across the tours is approximately **5.76 billion**.
+- **Taylor Swift's The Eras Tour** holds the No. 1 position among the ranked tours.
+- Taylor Swift has the highest average actual gross among the artists displayed, followed by Beyoncé and Celine Dion.
+- Adele has the lowest average actual gross among the nine artists.
+- The dashboard provides a comparison of actual and adjusted gross revenue, helping highlight differences in tour earnings.
+
+## Conclusion
+
+The analysis highlights the commercial success of women's concert tours and provides insights into artist performance, tour rankings, revenue, and show distribution.
