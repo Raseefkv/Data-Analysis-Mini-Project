@@ -41,7 +41,7 @@ The interactive dashboard includes:
 ## Key Insights
 
 - The dashboard covers **9 artists** and approximately **2,000 shows**.
-- The combined actual gross revenue across the tours is approximately **5.76 billion**.
+- The combined actual gross revenue across the tours is approximately **$5.76 billion**.
 - **Taylor Swift's The Eras Tour** holds the No. 1 position among the ranked tours.
 - Taylor Swift has the highest average actual gross among the artists displayed, followed by Beyoncé and Celine Dion.
 - Adele has the lowest average actual gross among the nine artists.
